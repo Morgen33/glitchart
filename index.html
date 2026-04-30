@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GlitchCanvas Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>GlitchCanvas Studio</h1>
+        <p>Upload an image and stack visual effects like a pro editor.</p>
+      </div>
+      <div class="actions">
+        <label class="upload-pill">Upload<input id="imageInput" type="file" accept="image/*" /></label>
+        <button id="downloadBtn">Save PNG</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="canvas-panel">
+        <div class="selection-tools">
+          <label><input type="checkbox" id="selectMode" /> Selection mode</label>
+          <label>Brush <input id="brushSize" type="range" min="20" max="260" value="120" /></label>
+          <button id="clearSelectionBtn">Clear Selection</button>
+        </div>
+        <canvas id="canvas" width="1080" height="1350"></canvas>
+        <div class="canvas-buttons">
+          <button id="applyBtn">⚡ Apply Effects</button>
+          <button id="resetBtn">↺ Reset</button>
+        </div>
+      </section>
+
+      <aside class="effects-panel" id="effectsPanel"></aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
